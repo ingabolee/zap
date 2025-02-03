@@ -1,0 +1,106 @@
+services:
+  # ─── OWASP ZAP ─────────────────────────────────────────────────
+  zap:
+    image: ghcr.io/zaproxy/zaproxy:stable
+    container_name: zap
+    command: >
+      zap.sh -daemon
+      -host 0.0.0.0
+      -port 8080
+      -config api.key=${ZAP_API_KEY}
+      -config api.addrs.addr.name=.*
+      -config api.addrs.addr.regex=true
+    ports:
+      - "8080:8080"
+    networks:
+      - zapnet
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "curl", "-sf", "http://localhost:8080/JSON/core/view/version/?apikey=${ZAP_API_KEY}"]
+      interval: 15s
+      timeout: 10s
+      retries: 10
+      start_period: 30s
+
+  # ─── AI Security Agent ─────────────────────────────────────────
+  agent:
+    build:
+      context: ./agent
+      dockerfile: Dockerfile
+    container_name: zap-agent
+    env_file: .env
+    ports:
+      - "${AGENT_PORT:-8000}:8000"
+    volumes:
+      - ./reports:/app/reports
+    networks:
+      - zapnet
+    extra_hosts:
+      - "zap:172.19.0.4"
+    depends_on:
+      zap:
+        condition: service_healthy
+      redis:
+        condition: service_healthy
+    restart: unless-stopped
+
+  # ─── Redis (job queue) ─────────────────────────────────────────
+  redis:
+    image: redis:7-alpine
+    container_name: zap-redis
+    ports:
+      - "6379:6379"
+    networks:
+      - zapnet
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 5
+    restart: unless-stopped
+
+  # ─── RQ Worker ─────────────────────────────────────────────────
+  worker:
+    build:
+      context: ./agent
+      dockerfile: Dockerfile
+    container_name: zap-worker
+    command: python -m app.worker
+    env_file: .env
+    volumes:
+      - ./reports:/app/reports
+    networks:
+      - zapnet
+    extra_hosts:
+      - "zap:172.19.0.4"
+    depends_on:
+      - redis
+      - zap
+    restart: unless-stopped
+
+  # ─── Ollama (optional local LLM) ────────────────────────────────
+  ollama:
+    image: ollama/ollama:latest
+    container_name: ollama
+    ports:
+      - "11434:11434"
+    volumes:
+      - ollama_data:/root/.ollama
+    networks:
+      - zapnet
+    restart: unless-stopped
+    # GPU: uncomment below for NVIDIA GPU passthrough
+    # deploy:
+    #   resources:
+    #     reservations:
+    #       devices:
+    #         - driver: nvidia
+    #           count: all
+    #           capabilities: [gpu]
+
+networks:
+  zapnet:
+    driver: bridge
+
+volumes:
+  ollama_data:
