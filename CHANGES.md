@@ -5,3 +5,4 @@
 [2025-03-18 00:27] Implement batch processing
 [2025-03-25 14:22] Add configuration schema
 [2025-03-25 23:45] Implement primary workflow
+[2025-04-01 08:11] Add configuration schema
