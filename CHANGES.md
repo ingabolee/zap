@@ -8,3 +8,4 @@
 [2025-04-01 08:11] Add configuration schema
 [2025-04-01 23:35] Introduce error handling framework
 [2025-04-02 15:30] Add utility functions
+[2025-04-07 17:22] Add core business logic
