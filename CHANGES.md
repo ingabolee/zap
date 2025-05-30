@@ -22,3 +22,4 @@
 [2025-05-20 19:37] Integrate external dependency
 [2025-05-21 23:45] Add configuration schema
 [2025-05-23 23:32] Add data persistence layer
+[2025-05-30 15:36] Add service integration
