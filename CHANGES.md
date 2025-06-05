@@ -25,3 +25,4 @@
 [2025-05-30 15:36] Add service integration
 [2025-05-31 09:02] Add data persistence layer
 [2025-05-31 09:10] Add core business logic
+[2025-06-05 23:53] Add API client module
