@@ -27,3 +27,4 @@
 [2025-05-31 09:10] Add core business logic
 [2025-06-05 23:53] Add API client module
 [2025-06-09 17:20] Introduce main feature set
+[2025-06-10 14:27] Implement input parsing
