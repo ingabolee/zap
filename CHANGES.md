@@ -31,3 +31,4 @@
 [2025-06-11 10:32] Add core business logic
 [2025-06-13 15:01] Introduce main feature set
 [2025-06-13 23:08] Implement core module
+[2025-06-26 08:56] Add service integration
