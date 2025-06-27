@@ -32,3 +32,4 @@
 [2025-06-13 15:01] Introduce main feature set
 [2025-06-13 23:08] Implement core module
 [2025-06-26 08:56] Add service integration
+[2025-06-27 11:27] Add routing and configuration layer
