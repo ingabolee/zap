@@ -42,3 +42,4 @@
 [2025-07-14 14:13] Improve module separation
 [2025-07-25 23:22] Improve module separation
 [2025-07-30 16:27] Improve readability
+[2025-07-31 00:10] Clean up unused code paths
