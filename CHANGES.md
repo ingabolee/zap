@@ -43,3 +43,4 @@
 [2025-07-25 23:22] Improve module separation
 [2025-07-30 16:27] Improve readability
 [2025-07-31 00:10] Clean up unused code paths
+[2025-08-02 11:08] Add edge case handling
