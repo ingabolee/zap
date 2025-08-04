@@ -45,3 +45,4 @@
 [2025-07-31 00:10] Clean up unused code paths
 [2025-08-02 11:08] Add edge case handling
 [2025-08-02 16:21] Improve readability
+[2025-08-04 21:07] Refactor configuration handling
