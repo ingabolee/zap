@@ -47,3 +47,4 @@
 [2025-08-02 16:21] Improve readability
 [2025-08-04 21:07] Refactor configuration handling
 [2025-08-11 09:36] Improve type safety
+[2025-08-11 21:46] Consolidate error types
