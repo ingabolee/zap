@@ -51,3 +51,4 @@
 [2025-08-12 19:36] Improve code organization
 [2025-08-13 21:23] Refactor service layer
 [2025-08-13 23:45] Refactor state transitions
+[2025-08-18 23:47] Refactor core module structure
