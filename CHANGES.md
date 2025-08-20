@@ -52,3 +52,4 @@
 [2025-08-13 21:23] Refactor service layer
 [2025-08-13 23:45] Refactor state transitions
 [2025-08-18 23:47] Refactor core module structure
+[2025-08-20 10:08] Refactor output pipeline
