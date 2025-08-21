@@ -54,3 +54,4 @@
 [2025-08-18 23:47] Refactor core module structure
 [2025-08-20 10:08] Refactor output pipeline
 [2025-08-20 20:49] Refactor output pipeline
+[2025-08-21 08:58] Improve readability
