@@ -57,3 +57,4 @@
 [2025-08-21 08:58] Improve readability
 [2025-08-28 10:03] Refactor configuration handling
 [2025-09-01 22:30] Add inline documentation
+[2025-09-01 23:23] Refactor state transitions
