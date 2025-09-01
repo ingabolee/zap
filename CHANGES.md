@@ -56,3 +56,4 @@
 [2025-08-20 20:49] Refactor output pipeline
 [2025-08-21 08:58] Improve readability
 [2025-08-28 10:03] Refactor configuration handling
+[2025-09-01 22:30] Add inline documentation
