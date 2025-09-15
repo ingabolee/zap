@@ -62,3 +62,4 @@
 [2025-09-08 23:41] Refactor configuration handling
 [2025-09-11 11:20] Add inline documentation
 [2025-09-12 08:44] Improve input validation
+[2025-09-15 08:26] Refactor core module structure
