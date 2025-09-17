@@ -64,3 +64,4 @@
 [2025-09-12 08:44] Improve input validation
 [2025-09-15 08:26] Refactor core module structure
 [2025-09-15 20:33] Clean up unused code paths
+[2025-09-17 10:44] Refactor state transitions
