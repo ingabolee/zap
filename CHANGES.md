@@ -88,3 +88,4 @@
 [2025-10-15 16:34] Add parameter validation
 [2025-10-23 17:19] Add inline documentation
 [2025-10-24 21:17] Improve type safety
+[2025-10-26 14:20] Consolidate error types
