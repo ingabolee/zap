@@ -91,3 +91,4 @@
 [2025-10-26 14:20] Consolidate error types
 [2025-10-26 15:28] Improve readability
 [2025-11-03 23:49] Improve module separation
+[2025-11-04 00:23] Add parameter validation
