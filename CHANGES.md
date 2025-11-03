@@ -90,3 +90,4 @@
 [2025-10-24 21:17] Improve type safety
 [2025-10-26 14:20] Consolidate error types
 [2025-10-26 15:28] Improve readability
+[2025-11-03 23:49] Improve module separation
