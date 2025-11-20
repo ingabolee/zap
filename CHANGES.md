@@ -97,3 +97,4 @@
 [2025-11-11 23:01] Improve code organization
 [2025-11-13 13:44] Add parameter validation
 [2025-11-13 15:17] Consolidate error types
+[2025-11-20 17:32] Improve module separation
