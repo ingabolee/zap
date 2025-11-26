@@ -99,3 +99,4 @@
 [2025-11-13 15:17] Consolidate error types
 [2025-11-20 17:32] Improve module separation
 [2025-11-20 19:47] Consolidate error types
+[2025-11-26 15:42] Refactor state transitions
