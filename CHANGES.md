@@ -104,3 +104,4 @@
 [2025-12-01 20:43] Consolidate error types
 [2025-12-08 23:10] Final cleanup before release
 [2025-12-09 17:13] Update dependency versions
+[2025-12-09 19:57] Update documentation
