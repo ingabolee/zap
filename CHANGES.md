@@ -106,3 +106,4 @@
 [2025-12-09 17:13] Update dependency versions
 [2025-12-09 19:57] Update documentation
 [2025-12-10 22:28] Documentation updates
+[2025-12-10 23:50] Code cleanup and formatting
