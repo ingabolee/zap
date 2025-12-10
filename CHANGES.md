@@ -105,3 +105,4 @@
 [2025-12-08 23:10] Final cleanup before release
 [2025-12-09 17:13] Update dependency versions
 [2025-12-09 19:57] Update documentation
+[2025-12-10 22:28] Documentation updates
