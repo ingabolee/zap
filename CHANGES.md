@@ -110,3 +110,4 @@
 [2025-12-11 20:44] Update dependency versions
 [2025-12-15 08:26] Improve variable naming
 [2025-12-19 19:54] Address review comments
+[2025-12-22 16:35] Update documentation
