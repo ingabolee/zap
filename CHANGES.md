@@ -112,3 +112,4 @@
 [2025-12-19 19:54] Address review comments
 [2025-12-22 16:35] Update documentation
 [2025-12-23 09:14] Fix edge case in processing logic
+[2025-12-23 12:26] Remove debug artifacts
