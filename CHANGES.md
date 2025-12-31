@@ -117,3 +117,4 @@
 [2025-12-24 00:24] Update documentation
 [2025-12-30 15:17] Remove debug artifacts
 [2025-12-30 20:58] Tune performance parameters
+[2025-12-31 08:12] Improve variable naming
