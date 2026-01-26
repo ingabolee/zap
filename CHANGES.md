@@ -125,3 +125,4 @@
 [2026-01-19 20:56] Update README with usage notes
 [2026-01-19 23:06] Update dependency versions
 [2026-01-20 19:22] Improve error messages
+[2026-01-26 14:01] Documentation updates
