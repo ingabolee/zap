@@ -129,3 +129,4 @@
 [2026-01-28 16:13] Fix edge case in processing logic
 [2026-02-04 08:56] Update README with usage notes
 [2026-02-04 15:42] Code cleanup and formatting
+[2026-02-05 10:09] Improve error messages
