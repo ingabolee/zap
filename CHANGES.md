@@ -137,3 +137,4 @@
 [2026-02-13 19:45] Code cleanup and formatting
 [2026-02-27 16:34] Final cleanup before release
 [2026-02-27 19:59] Address review comments
+[2026-03-02 14:06] Improve error messages
